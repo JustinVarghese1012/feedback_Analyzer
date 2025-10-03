@@ -1,8 +1,5 @@
 import { Navigate, Route, Routes } from "react-router-dom";
-<<<<<<< HEAD
 
-=======
->>>>>>> e7f5060 (final commit)
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import FeedbackForm from "./components/FeedbackForm";

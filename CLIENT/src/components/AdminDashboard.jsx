@@ -42,13 +42,9 @@ export default function AdminDashboard() {
 
   return (
     <div className="p-4 sm:p-6 bg-gray-100 min-h-[calc(100vh-64px)] pt-20">
-<<<<<<< HEAD
-      <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-center">Admin Dashboard</h2>
-=======
       <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-center">
         Admin Dashboard
       </h2>
->>>>>>> e7f5060 (final commit)
 
       {/* Summary Cards */}
       <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-8">
@@ -77,11 +73,7 @@ export default function AdminDashboard() {
         <div>User</div>
         <div className="text-center">Rating</div>
         <div>Comment</div>
-<<<<<<< HEAD
-        
-=======
 
->>>>>>> e7f5060 (final commit)
         <div className="text-center">Category</div>
         <div className="text-center">Sentiment</div>
       </div>
@@ -114,28 +106,26 @@ export default function AdminDashboard() {
                   {f.sentiment}
                 </div>
               </div>
-<<<<<<< HEAD
-              <div className="text-sm text-gray-700 break-words">{f.comment}</div>
-              <div className="text-xs text-gray-500">Category: {f.category}</div>
-=======
+
               <div className="text-sm text-gray-700 break-words">
                 {f.comment}
               </div>
               <div className="text-xs text-gray-500">
                 Category: {f.category}
               </div>
->>>>>>> e7f5060 (final commit)
+
+              <div className="text-sm text-gray-700 break-words">
+                {f.comment}
+              </div>
+              <div className="text-xs text-gray-500">
+                Category: {f.category}
+              </div>
             </div>
 
             {/* Desktop Layout */}
             <div className="hidden md:grid grid-cols-5 items-center">
               <div className="font-medium">{f.userId?.userName || "Admin"}</div>
               <div className="text-center">{f.rating} ⭐</div>
-<<<<<<< HEAD
-               
-=======
-
->>>>>>> e7f5060 (final commit)
               <div className="text-gray-700 break-words">{f.comment}</div>
               <div className="text-center capitalize">{f.category}</div>
               <div
@@ -149,7 +139,6 @@ export default function AdminDashboard() {
               >
                 {f.sentiment}
               </div>
-             
             </div>
           </div>
         ))}
